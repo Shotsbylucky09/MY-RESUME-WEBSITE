@@ -552,3 +552,91 @@ footer {
         padding: 24px;
     }
 }
+/* Updated 4-Column Stats Grid */
+.about-stats {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Experience Timeline */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-note {
+    margin-top: 10px;
+    font-size: 0.94rem !important;
+    line-height: 1.55;
+}
+
+/* Categorized Skills */
+.skills-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    padding: 26px;
+}
+
+.category-card h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+    color: var(--text-primary);
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag-list span {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    transition: var(--transition);
+}
+
+.tag-list span:hover {
+    background: var(--text-primary);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Clean Lists for Certifications & Highlights */
+.clean-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.clean-list li {
+    font-size: 0.96rem;
+    color: var(--text-secondary);
+    padding-left: 18px;
+    position: relative;
+}
+
+.clean-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
