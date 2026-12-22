@@ -3,122 +3,230 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portfolio and professional resume website.">
-    <title>Your Name | Developer Portfolio</title>
+    <meta name="description" content="Piyush Parmar — B.Tech IT Student at SGSITS Indore, Full-Stack Developer & Cinematographer.">
+    <title>Piyush Parmar | Developer & Creative Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">MyPortfolio<span>.</span></a>
-            <div class="nav-links">
+    <!-- Ambient Gradient Blobs -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="navbar-wrapper">
+        <nav class="navbar glass">
+            <a href="#home" class="logo">Piyush<span>.</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
+                <a href="#contact" class="nav-cta">Contact</a>
             </div>
         </nav>
     </header>
 
     <main>
+        <!-- Hero Section -->
         <section id="home" class="hero">
-            <div class="hero-content">
-                <p class="tagline">HELLO, WELCOME TO MY PORTFOLIO</p>
-                <h1>Hi, I'm <span>Your Name</span></h1>
-                <h2>Aspiring Software Developer</h2>
-                <p>
-                    I am passionate about technology, programming,
-                    problem-solving and building innovative projects.
+            <div class="hero-content reveal">
+                <div class="status-badge glass">
+                    <span class="pulse-dot"></span> Open to Internships & Collaborations
+                </div>
+                <h1>Hi, I'm <span class="gradient-text">Piyush Parmar</span></h1>
+                <h2>Full-Stack Developer &amp; Visual Creator</h2>
+                <p class="hero-subtitle">
+                    B.Tech IT student at SGSITS Indore crafting minimalist web apps,
+                    backend systems, and high-impact visual content under <strong>Shots by Lucky</strong>.
                 </p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn primary">Explore Projects</a>
-                    <a href="resume.pdf" class="btn secondary" download>Download Resume</a>
+                    <a href="resume.pdf" class="btn secondary glass" download>Download Resume</a>
                 </div>
             </div>
         </section>
 
+        <!-- About Section -->
         <section id="about" class="section">
-            <h2 class="section-title">About Me</h2>
-            <div class="content-card">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="content-card glass reveal">
                 <p>
-                    I am a motivated student interested in software development
-                    and modern technologies. I enjoy learning new programming
-                    languages, developing practical solutions and working
-                    on innovative projects.
+                    I'm a B.Tech Information Technology student at <strong>Shri G. S. Institute of Technology &amp; Science (SGSITS), Indore</strong>,
+                    passionate about building clean, responsive web applications and scalable backend systems.
+                    My design philosophy leans into minimalist, Apple-inspired interfaces with smooth motion and thoughtful typography.
                 </p>
                 <p>
-                    My goal is to continuously improve my technical skills
-                    and contribute to meaningful technology projects.
+                    Beyond code, I've spent 5 years as a freelance cinematographer and video editor creating short-form reels
+                    and visual branding through <strong>Shots by Lucky</strong>, blending engineering precision with creative storytelling.
                 </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">5+</span>
+                        <span class="stat-label">Years Creating Content</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">2028</span>
+                        <span class="stat-label">Expected Graduation</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">AWS &amp; MS</span>
+                        <span class="stat-label">Certified</span>
+                    </div>
+                </div>
             </div>
         </section>
 
+        <!-- Education Section -->
         <section id="education" class="section">
-            <h2 class="section-title">Education</h2>
-            <div class="content-card">
-                <h3>Your Degree / Course</h3>
-                <p>Your College Name</p>
-                <p>Year: 20XX – Present</p>
-                <p>CGPA / Percentage: Add your result</p>
+            <h2 class="section-title reveal">Education</h2>
+            <div class="education-grid">
+                <div class="content-card glass reveal">
+                    <div class="card-header">
+                        <h3>B.Tech in Information Technology</h3>
+                        <span class="badge">2024 – 2028</span>
+                    </div>
+                    <p class="institution">Shri G. S. Institute of Technology &amp; Science (SGSITS), Indore</p>
+                    <p class="meta">Enrollment: 0801IT241097 &nbsp;|&nbsp; CGPA: ~6.9 – 7.0</p>
+                </div>
+
+                <div class="content-card glass reveal">
+                    <div class="card-header">
+                        <h3>Higher Secondary (12th Grade)</h3>
+                        <span class="badge">Completed</span>
+                    </div>
+                    <p class="institution">Ujjain Public School, Ujjain</p>
+                    <p class="meta">Focus on Science &amp; Mathematics</p>
+                </div>
             </div>
         </section>
 
+        <!-- Skills Section -->
         <section id="skills" class="section">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">C / C++</div>
-                <div class="skill-card">HTML</div>
-                <div class="skill-card">CSS</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">Python</div>
-                <div class="skill-card">AWS Cloud</div>
-                <div class="skill-card">Git & GitHub</div>
-                <div class="skill-card">Problem Solving</div>
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <div class="skills-grid reveal">
+                <div class="skill-card glass">HTML5 &amp; CSS3</div>
+                <div class="skill-card glass">JavaScript (ES6+)</div>
+                <div class="skill-card glass">React &amp; Next.js</div>
+                <div class="skill-card glass">Tailwind CSS</div>
+                <div class="skill-card glass">Python &amp; FastAPI</div>
+                <div class="skill-card glass">C / C++</div>
+                <div class="skill-card glass">Java</div>
+                <div class="skill-card glass">AWS &amp; Firebase</div>
+                <div class="skill-card glass">Git &amp; GitHub</div>
+                <div class="skill-card glass">UI/UX Design</div>
+                <div class="skill-card glass">DaVinci Resolve</div>
+                <div class="skill-card glass">AI Prompting</div>
             </div>
         </section>
 
+        <!-- Projects Section -->
         <section id="projects" class="section">
-            <h2 class="section-title">My Projects</h2>
+            <h2 class="section-title reveal">Featured Projects</h2>
             <div class="projects-grid">
-                <article class="project-card">
-                    <h3>Project One</h3>
-                    <p>Add your project description here.</p>
-                    <a href="https://github.com/" target="_blank"
-                       rel="noopener noreferrer">View Project →</a>
+                <article class="project-card glass reveal">
+                    <div class="project-tags">
+                        <span>Next.js 15</span>
+                        <span>FastAPI</span>
+                        <span>Python</span>
+                    </div>
+                    <h3>Nexus Workspace</h3>
+                    <p>
+                        An adaptive productivity web application pairing a frosted-glass frontend
+                        with a high-performance Python FastAPI backend.
+                    </p>
+                    <a href="https://github.com/Shotsbylucky09" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub <span>→</span>
+                    </a>
                 </article>
 
-                <article class="project-card">
-                    <h3>Project Two</h3>
-                    <p>Add your second project description here.</p>
-                    <a href="https://github.com/" target="_blank"
-                       rel="noopener noreferrer">View Project →</a>
+                <article class="project-card glass reveal">
+                    <div class="project-tags">
+                        <span>Next.js 15</span>
+                        <span>OpenRouter</span>
+                        <span>NextAuth</span>
+                    </div>
+                    <h3>LUCKY AI</h3>
+                    <p>
+                        A unified multi-model AI aggregator interface enabling seamless switching
+                        across leading language models in one clean workspace.
+                    </p>
+                    <a href="https://github.com/Shotsbylucky09" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </article>
+
+                <article class="project-card glass reveal">
+                    <div class="project-tags">
+                        <span>HTML/CSS/JS</span>
+                        <span>HUD UI</span>
+                        <span>Interactive</span>
+                    </div>
+                    <h3>ATC360 View Project</h3>
+                    <p>
+                        Interactive web navigation HUD featuring welcome animations, image sequences,
+                        and virtual video tours of the SGSITS IT Department &amp; ATC Building.
+                    </p>
+                    <a href="https://github.com/Shotsbylucky09" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </article>
+
+                <article class="project-card glass reveal">
+                    <div class="project-tags">
+                        <span>Web Dev</span>
+                        <span>Firebase</span>
+                        <span>UI/UX</span>
+                    </div>
+                    <h3>Keshavi Graphics</h3>
+                    <p>
+                        Custom client website featuring dark/light mode toggling, dynamic accent colors,
+                        and real-time Firestore customer reviews.
+                    </p>
+                    <a href="https://github.com/Shotsbylucky09" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub <span>→</span>
+                    </a>
                 </article>
             </div>
         </section>
 
+        <!-- Contact Section -->
         <section id="contact" class="section">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="content-card contact-card">
-                <p>Email: your.email@example.com</p>
-                <p>Location: Your City, India</p>
-                <p><a href="https://linkedin.com/" target="_blank"
-                    rel="noopener noreferrer">LinkedIn Profile</a></p>
-                <p><a href="https://github.com/" target="_blank"
-                    rel="noopener noreferrer">GitHub Profile</a></p>
-                <a href="mailto:your.email@example.com" class="btn primary">
-                    Get In Touch
-                </a>
+            <h2 class="section-title reveal">Let's Connect</h2>
+            <div class="content-card contact-card glass reveal">
+                <p class="contact-lead">Have a project in mind or want to collaborate? Reach out anytime.</p>
+                <div class="contact-details">
+                    <a href="mailto:piyushparmal168@gmail.com" class="contact-item">
+                        <span class="label">Email</span>
+                        <span class="value">piyushparmal168@gmail.com</span>
+                    </a>
+                    <div class="contact-item">
+                        <span class="label">Location</span>
+                        <span class="value">Indore, Madhya Pradesh, India</span>
+                    </div>
+                </div>
+                <div class="hero-buttons" style="justify-content: center; margin-top: 2rem;">
+                    <a href="mailto:piyushparmal168@gmail.com" class="btn primary">Send an Email</a>
+                    <a href="https://github.com/Shotsbylucky09" target="_blank" rel="noopener noreferrer" class="btn secondary glass">GitHub</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn secondary glass">LinkedIn</a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>© <span id="year"></span> Your Name. All Rights Reserved.</p>
-        <p>Designed with passion and creativity.</p>
+        <p>© <span id="year"></span> Piyush Parmar. Built with clean code &amp; minimal design.</p>
     </footer>
 
 </body>
